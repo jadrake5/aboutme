@@ -1,16 +1,88 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 420" role="img" aria-label="Illustration of an electric guitar">
-  <rect width="300" height="420" fill="#1d2433"/>
-  <g transform="rotate(18 150 210)">
-    <path d="M140 15 L165 15 L162 62 L140 62 Z" fill="#e8e8e8"/>
-    <g fill="#c9c9c9"><circle cx="170" cy="22" r="4"/><circle cx="170" cy="32" r="4"/><circle cx="170" cy="42" r="4"/><circle cx="170" cy="52" r="4"/></g>
-    <rect x="142" y="60" width="16" height="170" fill="#e2c391"/>
-    <g fill="#333"><circle cx="150" cy="100" r="2.5"/><circle cx="150" cy="140" r="2.5"/><circle cx="150" cy="180" r="2.5"/></g>
-    <path d="M150 215 C120 205 85 215 95 255 C100 280 80 300 85 340 C92 395 208 395 215 340 C220 300 200 280 205 255 C215 215 180 205 150 215 Z" fill="#d7263d" stroke="#7a0f1d" stroke-width="5"/>
-    <path d="M120 250 L180 250 L185 345 L115 345 Z" fill="#f5f5f5"/>
-    <rect x="128" y="262" width="44" height="12" rx="3" fill="#222"/>
-    <rect x="128" y="290" width="44" height="12" rx="3" fill="#222"/>
-    <rect x="128" y="318" width="44" height="10" rx="2" fill="#888"/>
-    <g fill="#ddd"><circle cx="195" cy="330" r="7"/><circle cx="182" cy="356" r="7"/></g>
-    <g stroke="#f4f4f4" stroke-width="1"><line x1="144" y1="60" x2="144" y2="325"/><line x1="147" y1="60" x2="147" y2="325"/><line x1="150" y1="60" x2="150" y2="325"/><line x1="153" y1="60" x2="153" y2="325"/><line x1="156" y1="60" x2="156" y2="325"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" role="img" aria-label="Illustration of a sunburst electric guitar">
+  <defs>
+    <radialGradient id="ebg" cx="50%" cy="45%" r="70%">
+      <stop offset="0%" stop-color="#2c3650"/>
+      <stop offset="100%" stop-color="#121725"/>
+    </radialGradient>
+    <radialGradient id="burst" cx="50%" cy="62%" r="62%">
+      <stop offset="0%" stop-color="#f7c250"/>
+      <stop offset="45%" stop-color="#e07a22"/>
+      <stop offset="78%" stop-color="#8f2f10"/>
+      <stop offset="100%" stop-color="#2b0e05"/>
+    </radialGradient>
+    <linearGradient id="maple" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d9ad6a"/>
+      <stop offset="50%" stop-color="#ecc78a"/>
+      <stop offset="100%" stop-color="#d9ad6a"/>
+    </linearGradient>
+    <linearGradient id="chrome" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="50%" stop-color="#b9bec7"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </linearGradient>
+    <radialGradient id="eshine" cx="35%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="400" height="560" fill="url(#ebg)"/>
+  <ellipse cx="205" cy="545" rx="115" ry="9" fill="#000" opacity="0.35"/>
+
+  <!-- Headstock with six tuners on one side -->
+  <path d="M188 78 L186 40 Q186 18 206 16 L222 18 Q232 22 226 34 L218 52 L216 78 Z" fill="url(#maple)" stroke="#8a6232" stroke-width="2"/>
+  <g fill="url(#chrome)" stroke="#7c828c" stroke-width="1">
+    <rect x="226" y="24" width="12" height="6" rx="3"/><rect x="224" y="34" width="12" height="6" rx="3"/><rect x="222" y="44" width="12" height="6" rx="3"/>
+    <rect x="220" y="54" width="12" height="6" rx="3"/><rect x="218" y="64" width="12" height="6" rx="3"/><rect x="216" y="74" width="12" height="6" rx="3"/>
   </g>
+
+  <!-- Neck -->
+  <rect x="188" y="78" width="28" height="250" fill="url(#maple)"/>
+  <rect x="187" y="77" width="30" height="4" fill="#f4f1e8"/>
+  <g stroke="#9a9fa8" stroke-width="1.5">
+    <line x1="188" y1="102" x2="216" y2="102"/><line x1="188" y1="125" x2="216" y2="125"/><line x1="188" y1="147" x2="216" y2="147"/>
+    <line x1="188" y1="168" x2="216" y2="168"/><line x1="188" y1="188" x2="216" y2="188"/><line x1="188" y1="207" x2="216" y2="207"/>
+    <line x1="188" y1="225" x2="216" y2="225"/><line x1="188" y1="242" x2="216" y2="242"/><line x1="188" y1="258" x2="216" y2="258"/>
+    <line x1="188" y1="273" x2="216" y2="273"/><line x1="188" y1="287" x2="216" y2="287"/><line x1="188" y1="300" x2="216" y2="300"/>
+  </g>
+  <g fill="#2b1a0e"><circle cx="202" cy="136" r="2.6"/><circle cx="202" cy="178" r="2.6"/><circle cx="202" cy="216" r="2.6"/><circle cx="202" cy="250" r="2.6"/><circle cx="196" cy="280" r="2.4"/><circle cx="208" cy="280" r="2.4"/></g>
+
+  <!-- Double-cutaway body -->
+  <path d="M176 300 C170 270 150 250 132 258 C112 268 120 300 118 330 C116 360 92 380 94 430 C96 500 150 540 210 538 C270 536 312 500 308 440 C305 395 284 375 286 345 C288 315 300 290 288 268 C276 248 250 255 236 280 C230 292 226 300 224 300 Z"
+        fill="url(#burst)" stroke="#1a0802" stroke-width="4"/>
+
+  <!-- Pickguard -->
+  <path d="M182 300 L224 300 C236 300 252 310 258 330 L266 380 C270 400 262 420 248 428 L224 440 L188 446 C168 448 150 438 146 420 C142 404 152 392 160 384 C168 374 170 360 172 340 C174 320 176 300 182 300 Z" fill="#f6f2ea" stroke="#d5cfc2" stroke-width="1.5"/>
+  <g fill="#c9c3b5"><circle cx="186" cy="310" r="2"/><circle cx="248" cy="330" r="2"/><circle cx="258" cy="400" r="2"/><circle cx="160" cy="420" r="2"/></g>
+
+  <!-- Pickups -->
+  <rect x="174" y="345" width="56" height="20" rx="4" fill="#161616"/>
+  <rect x="174" y="395" width="56" height="20" rx="4" fill="#161616"/>
+  <g fill="#9ea3ab">
+    <circle cx="183" cy="355" r="2.2"/><circle cx="192" cy="355" r="2.2"/><circle cx="202" cy="355" r="2.2"/><circle cx="212" cy="355" r="2.2"/><circle cx="221" cy="355" r="2.2"/>
+    <circle cx="183" cy="405" r="2.2"/><circle cx="192" cy="405" r="2.2"/><circle cx="202" cy="405" r="2.2"/><circle cx="212" cy="405" r="2.2"/><circle cx="221" cy="405" r="2.2"/>
+  </g>
+
+  <!-- Bridge and tailpiece -->
+  <rect x="176" y="452" width="52" height="12" rx="3" fill="url(#chrome)" stroke="#7c828c" stroke-width="1"/>
+  <rect x="180" y="480" width="44" height="10" rx="4" fill="url(#chrome)" stroke="#7c828c" stroke-width="1"/>
+
+  <!-- Knobs and switch -->
+  <g fill="#f2d16b" stroke="#8a6a1c" stroke-width="1.5">
+    <circle cx="262" cy="462" r="9"/><circle cx="252" cy="492" r="9"/><circle cx="232" cy="514" r="9"/>
+  </g>
+  <rect x="262" y="316" width="4" height="16" rx="2" fill="url(#chrome)" transform="rotate(-20 264 324)"/>
+  <circle cx="264" cy="333" r="5" fill="#f6f2ea" stroke="#9ea3ab"/>
+
+  <!-- Strings -->
+  <g stroke="#e9ecf1" stroke-linecap="round">
+    <line x1="191" y1="79" x2="186" y2="485" stroke-width="1.3"/>
+    <line x1="195.5" y1="79" x2="193" y2="485" stroke-width="1.1"/>
+    <line x1="200" y1="79" x2="199.5" y2="485" stroke-width="1"/>
+    <line x1="204.5" y1="79" x2="205" y2="485" stroke-width="0.8"/>
+    <line x1="209" y1="79" x2="211.5" y2="485" stroke-width="0.7"/>
+    <line x1="213" y1="79" x2="218" y2="485" stroke-width="0.6"/>
+  </g>
+
+  <path d="M176 300 C170 270 150 250 132 258 C112 268 120 300 118 330 C116 360 92 380 94 430 C96 500 150 540 210 538 C270 536 312 500 308 440 C305 395 284 375 286 345 C288 315 300 290 288 268 C276 248 250 255 236 280 C230 292 226 300 224 300 Z" fill="url(#eshine)"/>
 </svg>
