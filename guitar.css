@@ -123,7 +123,11 @@ a:hover { color: #7a3b12; }
   width: 100%; height: 100%;
   border: 0;
 }
-.tableau-wrap { width: 100%; overflow-x: auto; }
+.tableau-wrap { overflow-x: auto; background-color: #111111; border-radius: 8px; padding: 12px 0; }
+.tableau-wrap .tableauPlaceholder { width: 740px; margin: 0 auto; }
+.viz-link { text-align: center; margin-top: 14px; }
+.viz-link a { display: inline-block; background-color: #b5541c; color: #ffffff; padding: 10px 18px; border-radius: 6px; text-decoration: none; font-family: "Trebuchet MS", Arial, sans-serif; font-weight: bold; }
+.viz-link a:hover { background-color: #7a3b12; color: #ffffff; }
 
 .tip {
   background-color: #fff2df;
