@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Adam Drake | Résumé</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Saira+Extra+Condensed:wght@600;700&family=Muli:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root { --brand: #002e5d; --accent: #4a90d9; }
+    body { font-family: 'Muli', system-ui, sans-serif; color: #495057; background: #eef2f7; }
+    h1, h2, h3 { font-family: 'Saira Extra Condensed', sans-serif; text-transform: uppercase; color: #343a40; }
+    .navbar { background-color: var(--brand); }
+    .navbar-brand { font-family: 'Saira Extra Condensed', sans-serif; font-size: 1.6rem; letter-spacing: .03em; }
+    .resume { max-width: 960px; background: #fff; border-radius: .75rem; box-shadow: 0 .5rem 1.5rem rgba(0,0,0,.08); }
+    .resume-header { background: linear-gradient(135deg, #002e5d, #0b4a8b); color: #fff; border-radius: .75rem .75rem 0 0; }
+    .resume-header h1 { color: #fff; font-size: 3.25rem; line-height: 1; }
+    .resume-header .tagline { color: #cfe0f3; }
+    .section-title { color: var(--brand); font-size: 1.6rem; border-bottom: 3px solid var(--accent); display: inline-block; padding-bottom: .15rem; margin-bottom: 1.25rem; }
+    .role { font-size: 1.35rem; margin-bottom: 0; }
+    .org { font-weight: 600; color: var(--brand); }
+    .date { color: var(--accent); font-weight: 600; white-space: nowrap; }
+    .entry + .entry { margin-top: 1.75rem; }
+    .skill-badge { background: #e7f0fa; color: var(--brand); font-weight: 600; border-radius: 999px; padding: .4rem .85rem; display: inline-block; margin: 0 .4rem .5rem 0; font-size: .9rem; }
+    .highlight { border-left: 4px solid var(--accent); background: #f5f9fd; padding: .9rem 1.1rem; border-radius: 0 .5rem .5rem 0; }
+    @media print {
+      .navbar, .no-print, footer { display: none !important; }
+      body { background: #fff; }
+      .resume { box-shadow: none; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-md navbar-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Adam Drake</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="resume.html">Résumé</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container py-5">
+    <div class="resume mx-auto">
+      <header class="resume-header p-4 p-md-5">
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-3">
+          <div>
+            <h1 class="mb-2">Jason Adam Drake</h1>
+            <p class="tagline mb-0 fs-5">Pre-Business Student · Brigham Young University · Provo, Utah</p>
+          </div>
+          <button class="btn btn-light no-print" onclick="window.print()"><i class="bi bi-printer me-2"></i>Print / Save PDF</button>
+        </div>
+      </header>
+
+      <div class="p-4 p-md-5">
+        <section class="mb-5">
+          <h2 class="section-title">Summary</h2>
+          <p class="highlight mb-0">Dependable BYU Pre-Business student working toward the Marriott School's Finance program. I bring six years of consistent part-time work experience and now support students and employees at the BYU ID Center. I'm building a foundation in accounting, economics, statistics, and AI in business, and I'm known for following through and doing the job right.</p>
+        </section>
+
+        <section class="mb-5">
+          <h2 class="section-title">Experience</h2>
+
+          <div class="entry">
+            <div class="d-flex flex-column flex-md-row justify-content-between">
+              <h3 class="role">ID Center Specialist</h3>
+              <span class="date">October 2026 – Present</span>
+            </div>
+            <p class="org mb-2">BYU ID Center · Provo, UT</p>
+            <ul class="mb-0">
+              <li>Assist students, faculty, and staff with BYU ID cards, including new cards, replacements, and photo updates.</li>
+              <li>Help cardholders add and manage Cougar Cash and set up specialty cards.</li>
+              <li>Troubleshoot Duo two-factor authentication issues so cardholders can get back into their BYU accounts.</li>
+              <li>Give friendly, accurate service at a busy front counter while protecting cardholders' personal information.</li>
+            </ul>
+          </div>
+
+          <div class="entry">
+            <div class="d-flex flex-column flex-md-row justify-content-between">
+              <h3 class="role">Custodial Assistant</h3>
+              <span class="date">2018 – 2024</span>
+            </div>
+            <p class="org mb-2">Katy Teen and Family Counseling · Katy, TX</p>
+            <ul class="mb-0">
+              <li>Kept restrooms, offices, and hallways clean and professional for a busy counseling practice for six years.</li>
+              <li>Worked independently on a set schedule and finished every task without daily supervision.</li>
+              <li>Helped the practice offer a welcoming, comfortable space for clients and families.</li>
+              <li>Balanced the job with a full high school course load for my entire time in high school.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="mb-5">
+          <h2 class="section-title">Education</h2>
+
+          <div class="entry">
+            <div class="d-flex flex-column flex-md-row justify-content-between">
+              <h3 class="role">Brigham Young University</h3>
+              <span class="date">Expected May 2028</span>
+            </div>
+            <p class="org mb-2">Pre-Business · Planning to apply to the BYU Marriott School of Business (Finance)</p>
+            <p class="mb-1"><strong>Completed or in progress:</strong> Financial Accounting (ACC 200), Economics, Introduction to AI in Business</p>
+            <p class="mb-0"><strong>Winter 2027:</strong> Marketing (MKTG 201), Statistics (STAT 121)</p>
+          </div>
+
+          <div class="entry">
+            <div class="d-flex flex-column flex-md-row justify-content-between">
+              <h3 class="role">Seven Lakes High School</h3>
+              <span class="date">Graduated 2023</span>
+            </div>
+            <p class="org mb-0">High School Diploma · Katy, TX</p>
+          </div>
+        </section>
+
+        <section class="mb-5">
+          <h2 class="section-title">Skills</h2>
+          <div class="row g-4">
+            <div class="col-md-4">
+              <h3 class="h5">Business</h3>
+              <span class="skill-badge">Financial accounting</span>
+              <span class="skill-badge">Economics</span>
+              <span class="skill-badge">Customer service</span>
+            </div>
+            <div class="col-md-4">
+              <h3 class="h5">Technical</h3>
+              <span class="skill-badge">Microsoft Office</span>
+              <span class="skill-badge">HTML &amp; CSS</span>
+              <span class="skill-badge">Bootstrap</span>
+              <span class="skill-badge">GitHub Pages</span>
+              <span class="skill-badge">Tableau</span>
+              <span class="skill-badge">AI tools</span>
+            </div>
+            <div class="col-md-4">
+              <h3 class="h5">Professional</h3>
+              <span class="skill-badge">Dependability</span>
+              <span class="skill-badge">Time management</span>
+              <span class="skill-badge">Attention to detail</span>
+              <span class="skill-badge">Working independently</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="mb-5">
+          <h2 class="section-title">Projects</h2>
+          <div class="entry">
+            <h3 class="role">Personal Website</h3>
+            <p class="mb-0">Designed and published this site on GitHub Pages using HTML, CSS, and Bootstrap. It includes a guitar page coded from scratch with an embedded video and an interactive Tableau chart, plus a joke generator web app built with AI.</p>
+          </div>
+        </section>
+
+        <section>
+          <h2 class="section-title">Interests</h2>
+          <p class="mb-0">Playing electric and acoustic guitar, weight training, and personal finance.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="py-4 text-center small text-secondary">&copy; 2026 Adam Drake</footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
