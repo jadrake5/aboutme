@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Six Strings: Electric &amp; Acoustic Guitar</title>
+  <link rel="stylesheet" href="guitar.css">
+</head>
+<body>
+
+  <div class="topbar" id="top">
+    <a class="brand" href="#top">Six Strings</a>
+    <a href="index.html">&larr; Back to my professional page</a>
+    <a href="index.html#education">Résumé</a>
+    <a href="jokes.html">Joke Generator App</a>
+  </div>
+
+  <div class="banner">
+    <h1>Six Strings: Electric &amp; Acoustic</h1>
+    <p>Why I love playing guitar, and how you can start too.</p>
+  </div>
+
+  <div class="content">
+
+    <div class="card toc">
+      <h2>On this page</h2>
+      <ul>
+        <li><a href="#why">Why I play</a></li>
+        <li><a href="#compare">Acoustic vs. electric</a></li>
+        <li><a href="#practice">My practice routine</a></li>
+        <li><a href="#video">Watch a first lesson</a></li>
+        <li><a href="#data">Guitar music by the numbers</a></li>
+      </ul>
+    </div>
+
+    <div class="card" id="why">
+      <h2>Why I play</h2>
+      <p>Guitar is the one thing that lets me switch off after a long day of classes. I play both acoustic and electric because they feel like two different instruments. The acoustic is great for quiet chords and singing along. The electric is where I go when I want to turn it up and work on riffs and solos.</p>
+      <p class="tip">Tip: Short daily practice beats one long weekly session. Fifteen focused minutes a day builds calluses and muscle memory faster.</p>
+    </div>
+
+    <div class="card" id="compare">
+      <h2>Acoustic vs. electric</h2>
+      <div class="two-col">
+        <div class="guitar-box">
+          <img src="images/acoustic.svg" alt="Illustration of an acoustic guitar">
+          <h3>Acoustic</h3>
+          <p>A hollow body projects sound on its own. No amp needed, so you can play anywhere. Heavier strings make it harder on your fingers at first, but they build strength fast.</p>
+          <p><strong>Best for:</strong> strumming, fingerpicking, campfire songs, worship music.</p>
+        </div>
+        <div class="guitar-box electric">
+          <img src="images/electric.svg" alt="Illustration of an electric guitar">
+          <h3>Electric</h3>
+          <p>A solid body with magnetic pickups sends the sound to an amplifier. Lighter strings and a slimmer neck make bends and fast runs easier. Pedals let you shape your tone.</p>
+          <p><strong>Best for:</strong> rock riffs, lead solos, blues, and trying out effects.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card routine" id="practice">
+      <h2>My practice routine</h2>
+      <ol>
+        <li>Warm up (5 minutes)
+          <ul>
+            <li>Chromatic finger exercise: frets 1-2-3-4 on every string</li>
+            <li>Slow stretches for the fretting hand</li>
+          </ul>
+        </li>
+        <li>Chords on the acoustic (10 minutes)
+          <ul>
+            <li>Switch between G, C, D, and Em with a metronome</li>
+            <li>Practice one new strumming pattern</li>
+          </ul>
+        </li>
+        <li>Lead work on the electric (10 minutes)
+          <ul>
+            <li>Minor pentatonic scale, position 1</li>
+            <li>String bends and vibrato</li>
+            <li>Learn one new riff</li>
+          </ul>
+        </li>
+        <li>Play a full song for fun (5+ minutes)</li>
+      </ol>
+      <p class="back-top"><a href="#top">Back to top &uarr;</a></p>
+    </div>
+
+    <div class="card" id="video">
+      <h2>Watch a first lesson</h2>
+      <p>This beginner lesson from Marty Schwartz covers the parts of the guitar, how to strum, and your first two chords. It's a great place to start.</p>
+      <div class="video-wrap">
+        <iframe src="https://www.youtube.com/embed/HNSaXAe8tyg"
+                title="Your First Guitar Lesson - Marty Schwartz"
+                allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen></iframe>
+      </div>
+    </div>
+
+    <div class="card" id="data">
+      <h2>Guitar music by the numbers</h2>
+      <p>This interactive Tableau chart by Sean Miller explores Rolling Stone's greatest metal albums, a genre built on electric guitar riffs. Hover over the dots to explore the albums.</p>
+      <div class="tableau-wrap">
+        <div class="tableauPlaceholder" id="vizMetal" style="position: relative">
+          <noscript><a href="https://public.tableau.com/views/TheGreatestMetalAlbumsofAll-Time/MoreMetal">View the visualization on Tableau Public</a></noscript>
+          <object class="tableauViz" style="display:none;">
+            <param name="host_url" value="https%3A%2F%2Fpublic.tableau.com%2F">
+            <param name="embed_code_version" value="3">
+            <param name="site_root" value="">
+            <param name="name" value="TheGreatestMetalAlbumsofAll-Time/MoreMetal">
+            <param name="tabs" value="no">
+            <param name="toolbar" value="yes">
+            <param name="language" value="en-US">
+          </object>
+        </div>
+      </div>
+      <script>
+        var divElement = document.getElementById('vizMetal');
+        var vizElement = divElement.getElementsByTagName('object')[0];
+        vizElement.style.width = '100%';
+        vizElement.style.height = '820px';
+        var scriptElement = document.createElement('script');
+        scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+        vizElement.parentNode.insertBefore(scriptElement, vizElement);
+      </script>
+      <p class="back-top"><a href="#top">Back to top &uarr;</a></p>
+    </div>
+
+  </div>
+
+  <footer>
+    <p>Made from scratch by Adam Drake &middot; <a href="index.html">Professional page</a> &middot; <a href="jokes.html">Joke Generator</a></p>
+  </footer>
+
+</body>
+</html>
