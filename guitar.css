@@ -16,23 +16,35 @@ h1, h2, h3 {
 a { color: #b5541c; }
 a:hover { color: #7a3b12; }
 
-/* --- Top navigation bar --- */
+/* --- Top navigation: my name in the top left, page links underneath --- */
 .topbar {
   background-color: #2b2118;
-  padding: 12px 24px;
+  padding: 16px 24px;
+}
+.topbar .brand {
+  display: block;
+  color: #f0a868;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  font-size: 1.6em;
+  font-weight: bold;
+  text-decoration: none;
+  margin-bottom: 8px;
+}
+.topbar .pages {
   display: flex;
   flex-wrap: wrap;
-  gap: 18px;
-  align-items: center;
+  gap: 6px;
 }
-.topbar a {
+.topbar .pages a {
   color: #f6efe3;
   text-decoration: none;
   font-family: "Trebuchet MS", Arial, sans-serif;
   font-weight: bold;
+  padding: 6px 12px;
+  border-radius: 6px;
 }
-.topbar a:hover { color: #f0a868; }
-.topbar .brand { margin-right: auto; color: #f0a868; font-size: 1.2em; }
+.topbar .pages a:hover { background-color: #4a3a2c; }
+.topbar .pages a.active { background-color: #f0a868; color: #2b2118; }
 
 /* --- Banner at the top of the page --- */
 .banner {
