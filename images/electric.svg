@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 420" role="img" aria-label="Illustration of an electric guitar">
+  <rect width="300" height="420" fill="#1d2433"/>
+  <g transform="rotate(18 150 210)">
+    <path d="M140 15 L165 15 L162 62 L140 62 Z" fill="#e8e8e8"/>
+    <g fill="#c9c9c9"><circle cx="170" cy="22" r="4"/><circle cx="170" cy="32" r="4"/><circle cx="170" cy="42" r="4"/><circle cx="170" cy="52" r="4"/></g>
+    <rect x="142" y="60" width="16" height="170" fill="#e2c391"/>
+    <g fill="#333"><circle cx="150" cy="100" r="2.5"/><circle cx="150" cy="140" r="2.5"/><circle cx="150" cy="180" r="2.5"/></g>
+    <path d="M150 215 C120 205 85 215 95 255 C100 280 80 300 85 340 C92 395 208 395 215 340 C220 300 200 280 205 255 C215 215 180 205 150 215 Z" fill="#d7263d" stroke="#7a0f1d" stroke-width="5"/>
+    <path d="M120 250 L180 250 L185 345 L115 345 Z" fill="#f5f5f5"/>
+    <rect x="128" y="262" width="44" height="12" rx="3" fill="#222"/>
+    <rect x="128" y="290" width="44" height="12" rx="3" fill="#222"/>
+    <rect x="128" y="318" width="44" height="10" rx="2" fill="#888"/>
+    <g fill="#ddd"><circle cx="195" cy="330" r="7"/><circle cx="182" cy="356" r="7"/></g>
+    <g stroke="#f4f4f4" stroke-width="1"><line x1="144" y1="60" x2="144" y2="325"/><line x1="147" y1="60" x2="147" y2="325"/><line x1="150" y1="60" x2="150" y2="325"/><line x1="153" y1="60" x2="153" y2="325"/><line x1="156" y1="60" x2="156" y2="325"/></g>
+  </g>
+</svg>
