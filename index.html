@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Adam Drake | About Me</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Saira+Extra+Condensed:wght@600;700&family=Muli:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root { --brand: #002e5d; --accent: #4a90d9; }
+    body { font-family: 'Muli', system-ui, sans-serif; color: #495057; padding-top: 56px; }
+    h1, h2, h3 { font-family: 'Saira Extra Condensed', sans-serif; text-transform: uppercase; color: #343a40; }
+    #sideNav { background-color: var(--brand); }
+    #sideNav .navbar-nav .nav-link { font-weight: 600; text-transform: uppercase; letter-spacing: .05em; color: rgba(255,255,255,.7); }
+    #sideNav .navbar-nav .nav-link:hover, #sideNav .navbar-nav .nav-link.active { color: #fff; }
+    .avatar { width: 10rem; height: 10rem; border-radius: 50%; border: .5rem solid rgba(255,255,255,.25);
+              background: linear-gradient(135deg,#0b4a8b,#4a90d9); color:#fff; display:flex; align-items:center;
+              justify-content:center; font-family:'Saira Extra Condensed',sans-serif; font-size:3.5rem; }
+    @media (min-width: 992px) {
+      body { padding-top: 0; padding-left: 17rem; }
+      #sideNav { flex-direction: column; justify-content: center; position: fixed; top: 0; left: 0;
+                 width: 17rem; height: 100vh; text-align: center; }
+      #sideNav .navbar-collapse { flex-grow: 0; width: 100%; display: flex; align-items: flex-start; }
+      #sideNav .navbar-nav { flex-direction: column; width: 100%; }
+      #sideNav .navbar-brand { margin: 0 auto 1rem; }
+    }
+    section.resume-section { display: flex; align-items: center; min-height: 100vh; padding: 5rem 1.5rem;
+                             max-width: 75rem; border-bottom: 1px solid #dee2e6; }
+    h1.display-name { font-size: 5rem; line-height: 1; }
+    .text-brand { color: var(--brand) !important; }
+    .subheading { font-family: 'Saira Extra Condensed', sans-serif; text-transform: uppercase; font-weight: 600; font-size: 1.5rem; }
+    .entry-date { color: var(--accent); font-weight: 600; white-space: nowrap; }
+    .social-icons a { display:inline-flex; align-items:center; justify-content:center; width:3.25rem; height:3.25rem;
+                      border-radius:50%; background:#495057; color:#fff; font-size:1.4rem; margin-right:1rem; text-decoration:none; }
+    .social-icons a:hover { background: var(--brand); }
+    .skill-list li { margin-bottom: .4rem; }
+    .skill-list i { color: var(--accent); }
+    .project-card { border: 0; border-left: 4px solid var(--accent); }
+  </style>
+</head>
+<body id="page-top">
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="sideNav">
+    <a class="navbar-brand" href="#page-top">
+      <span class="d-block d-lg-none">Adam Drake</span>
+      <span class="d-none d-lg-flex avatar mx-auto">AD</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarResponsive">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+        <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container-fluid p-0">
+    <section class="resume-section" id="about">
+      <div>
+        <h1 class="display-name mb-0">Adam <span class="text-brand">Drake</span></h1>
+        <div class="subheading mb-5">Pre-Business Student · Brigham Young University · Provo, UT</div>
+        <p class="lead mb-5">I'm a BYU student preparing to apply to the Marriott School of Business, with my sights set on finance. Six years of steady part-time work taught me to show up, take ownership, and do the job right the first time. Now I'm building on that with coursework in accounting, economics, and AI in business.</p>
+        <div class="social-icons">
+          <a href="https://github.com/jadrake5" id="github-link" aria-label="GitHub"><i class="bi bi-github"></i></a>
+          <a href="https://www.byu.edu/" aria-label="BYU"><i class="bi bi-mortarboard-fill"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="resume-section" id="education">
+      <div class="w-100">
+        <h2 class="mb-5">Education</h2>
+        <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
+          <div>
+            <h3 class="mb-0">Brigham Young University</h3>
+            <div class="subheading mb-3">Pre-Business · Planning to apply to Finance</div>
+            <p class="mb-1">Relevant coursework: Financial Accounting (ACC 200), Economics, Intro to AI in Business</p>
+          </div>
+          <div class="entry-date">Expected May 2028</div>
+        </div>
+        <div class="d-flex flex-column flex-md-row justify-content-between">
+          <div>
+            <h3 class="mb-0">Seven Lakes High School</h3>
+            <div class="subheading mb-3">Katy, Texas</div>
+            <p class="mb-0">High School Diploma</p>
+          </div>
+          <div class="entry-date">Graduated 2023</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="resume-section" id="experience">
+      <div class="w-100">
+        <h2 class="mb-5">Experience</h2>
+        <div class="d-flex flex-column flex-md-row justify-content-between">
+          <div>
+            <h3 class="mb-0">Custodial Assistant</h3>
+            <div class="subheading mb-3">Katy Teen and Family Counseling · Katy, TX</div>
+            <ul>
+              <li>Kept restrooms, offices, and hallways clean and professional for a busy counseling practice for six years.</li>
+              <li>Worked independently on a set schedule and finished every task without daily supervision.</li>
+              <li>Helped the practice offer a welcoming, comfortable space for clients and families.</li>
+            </ul>
+          </div>
+          <div class="entry-date">2018 – 2024</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="resume-section" id="skills">
+      <div class="w-100">
+        <h2 class="mb-5">Skills</h2>
+        <div class="row">
+          <div class="col-md-6">
+            <div class="subheading mb-3">Business &amp; Technical</div>
+            <ul class="list-unstyled skill-list">
+              <li><i class="bi bi-check2-circle me-2"></i>Financial accounting fundamentals</li>
+              <li><i class="bi bi-check2-circle me-2"></i>Microsoft Excel, Word, and PowerPoint</li>
+              <li><i class="bi bi-check2-circle me-2"></i>HTML, CSS, Bootstrap, and GitHub Pages</li>
+              <li><i class="bi bi-check2-circle me-2"></i>Tableau data visualization</li>
+              <li><i class="bi bi-check2-circle me-2"></i>Using AI tools in business work</li>
+            </ul>
+          </div>
+          <div class="col-md-6">
+            <div class="subheading mb-3">Professional</div>
+            <ul class="list-unstyled skill-list">
+              <li><i class="bi bi-check2-circle me-2"></i>Dependability and time management</li>
+              <li><i class="bi bi-check2-circle me-2"></i>Working independently</li>
+              <li><i class="bi bi-check2-circle me-2"></i>Attention to detail</li>
+              <li><i class="bi bi-check2-circle me-2"></i>Courtesy with clients and customers</li>
+            </ul>
+          </div>
+        </div>
+        <div class="subheading mt-4 mb-2">Interests</div>
+        <p class="mb-0">Playing electric and acoustic guitar, weight training, and personal finance.</p>
+      </div>
+    </section>
+
+    <section class="resume-section" id="projects">
+      <div class="w-100">
+        <h2 class="mb-5">Projects</h2>
+        <div class="row g-4">
+          <div class="col-md-6">
+            <div class="card project-card shadow-sm h-100">
+              <div class="card-body">
+                <h3 class="h4">Guitar Page</h3>
+                <p>A page coded from a blank HTML file about playing electric and acoustic guitar, with a lesson video and an interactive Tableau chart.</p>
+                <a href="guitar.html" class="btn btn-outline-primary">Open page</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="card project-card shadow-sm h-100">
+              <div class="card-body">
+                <h3 class="h4">Joke Generator</h3>
+                <p>A small web app built with AI help: pick a category, reveal the punchline, rate jokes, and save favorites.</p>
+                <a href="jokes.html" class="btn btn-outline-primary">Try the app</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Close the mobile menu after a link is tapped
+    document.querySelectorAll('#navbarResponsive .nav-link').forEach(function (link) {
+      link.addEventListener('click', function () {
+        var menu = document.getElementById('navbarResponsive');
+        if (menu.classList.contains('show')) bootstrap.Collapse.getOrCreateInstance(menu).hide();
+      });
+    });
+  </script>
+</body>
+</html>
