@@ -21,10 +21,13 @@
                          font-weight: 600; padding: .5rem .75rem; border-radius: .5rem; }
     .site-nav .pages a:hover { background: rgba(255,255,255,.1); color: #fff; }
     .site-nav .pages a.active { background: #fff; color: #1e4d2b; }
+    .site-nav .avatar { display: block; width: 4.5rem; height: 4.5rem; border-radius: 50%; overflow: hidden; border: 3px solid rgba(255,255,255,.35); margin-bottom: .75rem; }
+    .site-nav .avatar img { display: block; width: 280%; max-width: none; margin-left: -116.7%; margin-top: -7.4%; }
     @media (min-width: 992px) {
       body { padding-left: 16rem; }
       .site-nav { position: fixed; top: 0; left: 0; width: 16rem; height: 100vh; padding: 2rem 1.25rem; }
       .site-nav .pages { flex-direction: column; }
+      .site-nav .avatar { width: 8.5rem; height: 8.5rem; }
     }
     .resume { max-width: 960px; background: #fff; border-radius: .75rem; box-shadow: 0 .5rem 1.5rem rgba(0,0,0,.08); }
     .resume-header { background: linear-gradient(135deg, #1e4d2b, #2d6a3e); color: #fff; border-radius: .75rem .75rem 0 0; }
@@ -41,6 +44,7 @@
 </head>
 <body>
   <nav class="site-nav" aria-label="Site pages">
+    <span class="avatar"><img src="images/IMG_4241.jpeg" alt="Photo of Adam Drake"></span>
     <a class="brand" href="index.html">Adam Drake</a>
     <div class="brand-sub">BYU Pre-Business Student</div>
     <ul class="pages">
