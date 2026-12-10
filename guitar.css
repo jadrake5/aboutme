@@ -172,3 +172,30 @@ footer {
   font-family: "Trebuchet MS", Arial, sans-serif;
 }
 footer a { color: #f0a868; }
+
+/* --- Bigger Tableau chart and easy-to-read table --- */
+@media (min-width: 960px) {
+  .tableau-wrap .tableauPlaceholder { zoom: 1.2; }
+}
+.table-title { margin: 28px 0 10px; }
+.peaks {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 1.05em;
+}
+.peaks th {
+  text-align: left;
+  background-color: #2b2118;
+  color: #f0a868;
+  padding: 10px 14px;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+}
+.peaks td {
+  padding: 8px 14px;
+  border-bottom: 1px solid #ead9c3;
+}
+.peaks th:last-child, .peaks td:last-child { text-align: right; width: 90px; }
+.peaks td:last-child { font-weight: bold; color: #b5541c; font-family: "Trebuchet MS", Arial, sans-serif; }
+.peaks tbody tr:nth-child(even) { background-color: #fffaf3; }
+.peaks tr.top td { background-color: #fff2df; }
+.table-note { font-size: 0.85em; font-style: italic; color: #5a4636; }
